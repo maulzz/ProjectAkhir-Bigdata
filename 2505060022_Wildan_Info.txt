@@ -1,0 +1,4 @@
+NPM		 2505060022
+SEED		: 60022
+Vairan		: 2
+Tautan GitHub 	: https://github.com/maulzz/ProjectAkhir-Bigdata
